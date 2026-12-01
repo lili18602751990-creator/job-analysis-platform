@@ -1,6 +1,8 @@
 # 产品求职分析台 · 公开版
 
-小红书 / 公众号面经、Boss 在招岗位、AI 知识卡的本地检索与筛选平台。
+**在线访问：https://lili18602751990-creator.github.io/job-analysis-platform/**
+
+小红书 / 公众号面经、Boss 在招岗位、AI 知识卡的检索与筛选平台。
 所有计算都在浏览器里完成，不需要后端、不上传数据。
 
 ## 已隔离的功能
@@ -15,10 +17,19 @@
 总览（数据地图 / 主题对比 / 公司对比）、资料库（经验库 / 岗位库 / 洞察 / 补充笔记 / 收藏）、
 简历工作台（按 JD 改写并导出 PDF）、AI 知识库（138 张卡片）、全内容搜索、问答（基于公开资料检索）。
 
-## 本地打开
-
-直接双击 `index.html`，或运行 `python -m http.server 8000` 后访问 http://localhost:8000 。
-
 ## 部署
 
 本目录即 GitHub Pages 站点根目录，`index.html` 为入口，`.nojekyll` 用于跳过 Jekyll 处理。
+
+- 站点地址：https://lili18602751990-creator.github.io/job-analysis-platform/
+- 推送到 `main` 分支后由 GitHub Pages 自动重建，链接不变
+
+## 本地调试（仅开发用）
+
+克隆仓库后在本目录执行：
+
+```bash
+python -m http.server 8000
+```
+
+然后浏览器打开 `http://localhost:8000`。这只是本机自测方式，外部无法访问；对外分享请使用上面的在线地址。
