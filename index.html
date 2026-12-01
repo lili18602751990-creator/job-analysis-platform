@@ -1184,6 +1184,25 @@ tr.ov-click:hover td b{color:var(--blue)}
 .aikb-copy:hover{color:var(--brand);border-color:#f0b8b8}
 .aikb-more{border:none;background:none;color:var(--brand);font-size:12px;font-weight:700;cursor:pointer;padding:8px 0 0;font-family:inherit}
 .aikb-empty{text-align:center;color:var(--sub);font-size:13px;padding:40px 0}
+
+.suite{background:var(--bg);padding:16px 0 4px}
+.suite-kicker{font-size:12px;font-weight:700;color:var(--brand);letter-spacing:.04em}
+.suite-title{font-size:22px;font-weight:800;margin-top:2px}
+.suite-lead{color:var(--sub);font-size:13px;margin-top:4px;max-width:720px}
+.suite-label{margin:14px 0 8px;font-size:12px;font-weight:700;color:#9ca3af}
+.suite-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.suite-card{display:block;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;color:inherit;text-decoration:none}
+.suite-card:hover{text-decoration:none;border-color:#f0b8b8;box-shadow:var(--shadow)}
+.suite-card.current{background:var(--brand-soft);border-color:#f3c1c1}
+.suite-card span{display:block;font-size:11px;font-weight:700;color:var(--brand)}
+.suite-card strong{display:block;margin-top:2px;font-size:14px;color:var(--ink)}
+.suite-card p{margin-top:2px;font-size:12px;line-height:1.45;color:var(--sub)}
+.suite-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.suite-step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px}
+.suite-step b{display:block;font-size:11px;color:var(--brand)}
+.suite-step strong{display:block;margin-top:2px;font-size:14px}
+.suite-step em{display:block;margin-top:2px;font-style:normal;font-size:12px;color:var(--sub);line-height:1.45}
+@media(max-width:720px){.suite-grid,.suite-steps{grid-template-columns:1fr}}
 mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 1px}
 </style>
 </head>
@@ -1192,11 +1211,41 @@ mark{background:#ffe08a;color:inherit;border-radius:3px;padding:0 1px}
   <div class="wrap">
     <div class="brand">
       <h1>🎯 产品求职分析台</h1>
-      <p>产品经理秋招决策系统 · 基于真实面经与背景匹配分析</p>
+      <p>面经、岗位和知识卡放在一页里筛。计算留在这台浏览器，不上传简历。</p>
     </div>
     <div class="stat-bar" id="headerStats"></div>
   </div>
 </header>
+<section class="suite">
+  <div class="wrap">
+    <p class="suite-kicker">算在本机 · 不上传简历</p>
+    <h2 class="suite-title">产品求职分析台</h2>
+    <p class="suite-lead">先看资料落在哪，再按公司和主题筛，最后按岗位改一版能核对的说法。</p>
+    <div class="suite-steps">
+      <div class="suite-step"><b>01</b><strong>资料在哪</strong><em>面经、在招岗位、知识卡先铺开</em></div>
+      <div class="suite-step"><b>02</b><strong>和谁对得上</strong><em>按公司、主题和背景筛到能用的几条</em></div>
+      <div class="suite-step"><b>03</b><strong>怎么写</strong><em>按 JD 改写，答案只留在这台浏览器</em></div>
+    </div>
+    <p class="suite-label">同一套做法做出来的三件软件</p>
+    <div class="suite-grid">
+      <a class="suite-card" href="https://lili18602751990-creator.github.io/budget-vs-actual/">
+        <span>预实对比与报告</span>
+        <strong>先看差在哪</strong>
+        <p>对照预算与实际，把超支写成能核对的专题报告。</p>
+      </a>
+      <a class="suite-card" href="https://lili18602751990-creator.github.io/today-eat/">
+        <span>今天吃什么</span>
+        <strong>拆一只饼干，决定这一顿</strong>
+        <p>回答三个问题，找到今天这一顿。</p>
+      </a>
+      <div class="suite-card current">
+        <span>正在看</span>
+        <strong>产品求职分析台</strong>
+        <p>小红书面经、在招岗位和 AI 知识卡都在浏览器里检索。</p>
+      </div>
+    </div>
+  </div>
+</section>
 <nav>
   <div class="wrap" id="navBar"></div>
 </nav>

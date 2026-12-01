@@ -1,6 +1,18 @@
 # 产品求职分析台 · 公开版
 
+面经、岗位和知识卡放在一页里筛。计算留在这台浏览器，不上传简历。
+
 **在线访问：https://lili18602751990-creator.github.io/job-analysis-platform/**
+
+1. **资料在哪**：面经、在招岗位、知识卡先铺开
+2. **和谁对得上**：按公司、主题和背景筛到能用的几条
+3. **怎么写**：按 JD 改写，答案只留在这台浏览器
+
+同一套做法做出来的三件软件：
+
+- [预实对比与报告](https://lili18602751990-creator.github.io/budget-vs-actual/) — 先看差在哪，再写成能核对的专题报告
+- [今天吃什么](https://lili18602751990-creator.github.io/today-eat/) — 拆一只饼干，决定这一顿
+- [产品求职分析台](https://lili18602751990-creator.github.io/job-analysis-platform/) — 正在看的这一件
 
 小红书 / 公众号面经、Boss 在招岗位、AI 知识卡的检索与筛选平台。
 所有计算都在浏览器里完成，不需要后端、不上传数据。
